@@ -1,0 +1,2425 @@
+fileFormatVersion: 2
+guid: 299bd9af66918b046b81863c66ba199a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -27653339625763873
+    second: yuz_idle_sprite_sheet_0
+  - first:
+      213: -1190525776145664895
+    second: yuz_idle_sprite_sheet_1
+  - first:
+      213: 5578761763247929325
+    second: yuz_idle_sprite_sheet_2
+  - first:
+      213: 6786358997540287393
+    second: yuz_idle_sprite_sheet_3
+  - first:
+      213: -8345640115605438912
+    second: yuz_idle_sprite_sheet_4
+  - first:
+      213: 4756240028344400503
+    second: yuz_idle_sprite_sheet_5
+  - first:
+      213: 6190080536534951015
+    second: yuz_idle_sprite_sheet_6
+  - first:
+      213: 4175987024570984979
+    second: yuz_idle_sprite_sheet_7
+  - first:
+      213: 8433027283346285147
+    second: yuz_idle_sprite_sheet_8
+  - first:
+      213: -3987418536818257583
+    second: yuz_idle_sprite_sheet_9
+  - first:
+      213: 3005543287090321412
+    second: yuz_idle_sprite_sheet_10
+  - first:
+      213: 1003413461272364949
+    second: yuz_idle_sprite_sheet_11
+  - first:
+      213: -7050701587588793479
+    second: yuz_idle_sprite_sheet_12
+  - first:
+      213: 6675988440545518016
+    second: yuz_idle_sprite_sheet_13
+  - first:
+      213: -3117650564076140401
+    second: yuz_idle_sprite_sheet_14
+  - first:
+      213: -7578888729183152857
+    second: yuz_idle_sprite_sheet_15
+  - first:
+      213: -2200201995144747021
+    second: yuz_idle_sprite_sheet_16
+  - first:
+      213: -6019244258211683390
+    second: yuz_idle_sprite_sheet_17
+  - first:
+      213: -5252257762008541408
+    second: yuz_idle_sprite_sheet_18
+  - first:
+      213: -4326108783006551268
+    second: yuz_idle_sprite_sheet_19
+  - first:
+      213: 5523871015244976996
+    second: yuz_idle_sprite_sheet_20
+  - first:
+      213: 3662801027751710990
+    second: yuz_idle_sprite_sheet_21
+  - first:
+      213: -8382502386790401052
+    second: yuz_idle_sprite_sheet_22
+  - first:
+      213: 1072060294604587309
+    second: yuz_idle_sprite_sheet_23
+  - first:
+      213: 9150260907597286231
+    second: yuz_idle_sprite_sheet_24
+  - first:
+      213: -6151626293523453934
+    second: yuz_idle_sprite_sheet_25
+  - first:
+      213: 987559562093768990
+    second: yuz_idle_sprite_sheet_26
+  - first:
+      213: 8626713887832573598
+    second: yuz_idle_sprite_sheet_27
+  - first:
+      213: -2671774022925897136
+    second: yuz_idle_sprite_sheet_28
+  - first:
+      213: -2738266592342920216
+    second: yuz_idle_sprite_sheet_29
+  - first:
+      213: 4674223884738904342
+    second: yuz_idle_sprite_sheet_30
+  - first:
+      213: 214644614258529506
+    second: yuz_idle_sprite_sheet_31
+  - first:
+      213: -7576342641120298581
+    second: yuz_idle_sprite_sheet_32
+  - first:
+      213: -846431089546144378
+    second: yuz_idle_sprite_sheet_33
+  - first:
+      213: -1190176804853006662
+    second: yuz_idle_sprite_sheet_34
+  - first:
+      213: 5603115314209074258
+    second: yuz_idle_sprite_sheet_35
+  - first:
+      213: 6284632169362705302
+    second: yuz_idle_sprite_sheet_36
+  - first:
+      213: -2107670340316532147
+    second: yuz_idle_sprite_sheet_37
+  - first:
+      213: -172297518877579241
+    second: yuz_idle_sprite_sheet_38
+  - first:
+      213: -4508119937331012985
+    second: yuz_idle_sprite_sheet_39
+  - first:
+      213: -8314985418090367504
+    second: yuz_idle_sprite_sheet_40
+  - first:
+      213: -4807228809818000535
+    second: yuz_idle_sprite_sheet_41
+  - first:
+      213: 1480907909232465817
+    second: yuz_idle_sprite_sheet_42
+  - first:
+      213: -5410541920138435445
+    second: yuz_idle_sprite_sheet_43
+  - first:
+      213: 4588737431492257168
+    second: yuz_idle_sprite_sheet_44
+  - first:
+      213: -5070313026428039348
+    second: yuz_idle_sprite_sheet_45
+  - first:
+      213: 6072662453567923991
+    second: yuz_idle_sprite_sheet_46
+  - first:
+      213: -8366741840811138968
+    second: yuz_idle_sprite_sheet_47
+  - first:
+      213: -7510772280167996141
+    second: yuz_idle_sprite_sheet_48
+  - first:
+      213: -6486159531930723599
+    second: yuz_idle_sprite_sheet_49
+  - first:
+      213: 1924758330890207314
+    second: yuz_idle_sprite_sheet_50
+  - first:
+      213: 5329258293117626530
+    second: yuz_idle_sprite_sheet_51
+  - first:
+      213: 3366942168981304860
+    second: yuz_idle_sprite_sheet_52
+  - first:
+      213: -8799799311742468616
+    second: yuz_idle_sprite_sheet_53
+  - first:
+      213: 4236500162695423323
+    second: yuz_idle_sprite_sheet_54
+  - first:
+      213: 1116609826311173001
+    second: yuz_idle_sprite_sheet_55
+  - first:
+      213: 987681631621398186
+    second: yuz_idle_sprite_sheet_56
+  - first:
+      213: 7270910314639069436
+    second: yuz_idle_sprite_sheet_57
+  - first:
+      213: -777495647792246111
+    second: yuz_idle_sprite_sheet_58
+  - first:
+      213: -4228061547406187388
+    second: yuz_idle_sprite_sheet_59
+  - first:
+      213: -1231321290158159539
+    second: yuz_idle_sprite_sheet_60
+  - first:
+      213: 709585616295192984
+    second: yuz_idle_sprite_sheet_61
+  - first:
+      213: 2126633317542477537
+    second: yuz_idle_sprite_sheet_62
+  - first:
+      213: -6799204363109544374
+    second: yuz_idle_sprite_sheet_63
+  - first:
+      213: -6136340897248539534
+    second: yuz_idle_sprite_sheet_64
+  - first:
+      213: -588537082970901459
+    second: yuz_idle_sprite_sheet_65
+  - first:
+      213: 2575081617083741479
+    second: yuz_idle_sprite_sheet_66
+  - first:
+      213: -7627793420489185714
+    second: yuz_idle_sprite_sheet_67
+  - first:
+      213: 8627116844058552961
+    second: yuz_idle_sprite_sheet_68
+  - first:
+      213: -7311352960794068210
+    second: yuz_idle_sprite_sheet_69
+  - first:
+      213: 3589392606080154306
+    second: yuz_idle_sprite_sheet_70
+  - first:
+      213: 8812352750578186373
+    second: yuz_idle_sprite_sheet_71
+  - first:
+      213: -3684862950481795036
+    second: yuz_idle_sprite_sheet_72
+  - first:
+      213: 1911384848888679386
+    second: yuz_idle_sprite_sheet_73
+  - first:
+      213: -2068491941509703517
+    second: yuz_idle_sprite_sheet_74
+  - first:
+      213: 5502340201327951873
+    second: yuz_idle_sprite_sheet_75
+  - first:
+      213: -4493093055107808768
+    second: yuz_idle_sprite_sheet_76
+  - first:
+      213: 78575250543059301
+    second: yuz_idle_sprite_sheet_77
+  - first:
+      213: -452635549270936066
+    second: yuz_idle_sprite_sheet_78
+  - first:
+      213: 8478596098383299527
+    second: yuz_idle_sprite_sheet_79
+  - first:
+      213: -1495726144219793360
+    second: yuz_idle_sprite_sheet_80
+  - first:
+      213: 4339949865006053285
+    second: yuz_idle_sprite_sheet_81
+  - first:
+      213: -795054718691948013
+    second: yuz_idle_sprite_sheet_82
+  - first:
+      213: 5684603518217447440
+    second: yuz_idle_sprite_sheet_83
+  - first:
+      213: 5648815534056453225
+    second: yuz_idle_sprite_sheet_84
+  - first:
+      213: 4194632202510199952
+    second: yuz_idle_sprite_sheet_85
+  - first:
+      213: 4719827061458294468
+    second: yuz_idle_sprite_sheet_86
+  - first:
+      213: -4076038858968332900
+    second: yuz_idle_sprite_sheet_87
+  - first:
+      213: -963038161630443856
+    second: yuz_idle_sprite_sheet_88
+  - first:
+      213: -1240409256189468256
+    second: yuz_idle_sprite_sheet_89
+  - first:
+      213: 9193619198214997766
+    second: yuz_idle_sprite_sheet_90
+  - first:
+      213: 3803633554907133054
+    second: yuz_idle_sprite_sheet_91
+  - first:
+      213: 2119678379577280443
+    second: yuz_idle_sprite_sheet_92
+  - first:
+      213: 8795417616530738504
+    second: yuz_idle_sprite_sheet_93
+  - first:
+      213: 228398075748448575
+    second: yuz_idle_sprite_sheet_94
+  - first:
+      213: -6584428484477819622
+    second: yuz_idle_sprite_sheet_95
+  - first:
+      213: -3683490031767662597
+    second: yuz_idle_sprite_sheet_96
+  - first:
+      213: -5491982773471026580
+    second: yuz_idle_sprite_sheet_97
+  - first:
+      213: -7894294577475845318
+    second: yuz_idle_sprite_sheet_98
+  - first:
+      213: 2279473510620643141
+    second: yuz_idle_sprite_sheet_99
+  - first:
+      213: -6962590640594830126
+    second: yuz_idle_sprite_sheet_100
+  - first:
+      213: -6640969952069438243
+    second: yuz_idle_sprite_sheet_101
+  - first:
+      213: 8286377564238604641
+    second: yuz_idle_sprite_sheet_102
+  - first:
+      213: 9120645915755828419
+    second: yuz_idle_sprite_sheet_103
+  - first:
+      213: 135249127097576977
+    second: yuz_idle_sprite_sheet_104
+  - first:
+      213: 785450467861789457
+    second: yuz_idle_sprite_sheet_105
+  - first:
+      213: -7225256465881925194
+    second: yuz_idle_sprite_sheet_106
+  - first:
+      213: 1942988493304024161
+    second: yuz_idle_sprite_sheet_107
+  - first:
+      213: -6879250657100317316
+    second: yuz_idle_sprite_sheet_108
+  - first:
+      213: -7381703821993210136
+    second: yuz_idle_sprite_sheet_109
+  - first:
+      213: -3413273139454154213
+    second: yuz_idle_sprite_sheet_110
+  - first:
+      213: 5463236460106513863
+    second: yuz_idle_sprite_sheet_111
+  - first:
+      213: -5132732341628382138
+    second: yuz_idle_sprite_sheet_112
+  - first:
+      213: -6301233546012975802
+    second: yuz_idle_sprite_sheet_113
+  - first:
+      213: 8774119640485549443
+    second: yuz_idle_sprite_sheet_114
+  - first:
+      213: -9058006116596084824
+    second: yuz_idle_sprite_sheet_115
+  - first:
+      213: -1836242365540504296
+    second: yuz_idle_sprite_sheet_116
+  - first:
+      213: 5207941718776735103
+    second: yuz_idle_sprite_sheet_117
+  - first:
+      213: -3041358405003561459
+    second: yuz_idle_sprite_sheet_118
+  - first:
+      213: -2233502614674166934
+    second: yuz_idle_sprite_sheet_119
+  - first:
+      213: 8313824690014553480
+    second: yuz_idle_sprite_sheet_120
+  - first:
+      213: 144309715275478110
+    second: yuz_idle_sprite_sheet_121
+  - first:
+      213: 5083661785486036810
+    second: yuz_idle_sprite_sheet_122
+  - first:
+      213: 364807549527709852
+    second: yuz_idle_sprite_sheet_123
+  - first:
+      213: -2875250817140965321
+    second: yuz_idle_sprite_sheet_124
+  - first:
+      213: 3355878482665003521
+    second: yuz_idle_sprite_sheet_125
+  - first:
+      213: -9143493452618809335
+    second: yuz_idle_sprite_sheet_126
+  - first:
+      213: 1511316880866197253
+    second: yuz_idle_sprite_sheet_127
+  - first:
+      213: 7540191639208623985
+    second: yuz_idle_sprite_sheet_128
+  - first:
+      213: 3035361542398524825
+    second: yuz_idle_sprite_sheet_129
+  - first:
+      213: -2483925591956255002
+    second: yuz_idle_sprite_sheet_130
+  - first:
+      213: 123162560834517745
+    second: yuz_idle_sprite_sheet_131
+  - first:
+      213: -3632725160439216325
+    second: yuz_idle_sprite_sheet_132
+  - first:
+      213: 7691076172028216279
+    second: yuz_idle_sprite_sheet_133
+  - first:
+      213: 1399128298991980390
+    second: yuz_idle_sprite_sheet_134
+  - first:
+      213: -4178739285999492235
+    second: yuz_idle_sprite_sheet_135
+  - first:
+      213: -2980347891930543905
+    second: yuz_idle_sprite_sheet_136
+  - first:
+      213: 2128577746429632691
+    second: yuz_idle_sprite_sheet_137
+  - first:
+      213: -1484476385625676753
+    second: yuz_idle_sprite_sheet_138
+  - first:
+      213: 4776747212418182373
+    second: yuz_idle_sprite_sheet_139
+  - first:
+      213: -7472984251002266066
+    second: yuz_idle_sprite_sheet_140
+  - first:
+      213: -8965349979439556268
+    second: yuz_idle_sprite_sheet_141
+  - first:
+      213: 4060514859284222362
+    second: yuz_idle_sprite_sheet_142
+  - first:
+      213: 4583559045791047917
+    second: yuz_idle_sprite_sheet_143
+  - first:
+      213: -8143200837039350297
+    second: yuz_idle_sprite_sheet_144
+  - first:
+      213: 1222899638950122535
+    second: yuz_idle_sprite_sheet_145
+  - first:
+      213: -4358279843232233615
+    second: yuz_idle_sprite_sheet_146
+  - first:
+      213: 1402873301416433923
+    second: yuz_idle_sprite_sheet_147
+  - first:
+      213: 4149097804437164079
+    second: yuz_idle_sprite_sheet_148
+  - first:
+      213: 3193015601143551025
+    second: yuz_idle_sprite_sheet_149
+  - first:
+      213: 2950022477300136064
+    second: yuz_idle_sprite_sheet_150
+  - first:
+      213: 8843562595722595118
+    second: yuz_idle_sprite_sheet_151
+  - first:
+      213: -1206282676672638676
+    second: yuz_idle_sprite_sheet_152
+  - first:
+      213: 2028728257376916790
+    second: yuz_idle_sprite_sheet_153
+  - first:
+      213: -6384399379751010167
+    second: yuz_idle_sprite_sheet_154
+  - first:
+      213: -2937956368098477526
+    second: yuz_idle_sprite_sheet_155
+  - first:
+      213: 1059283238645664196
+    second: yuz_idle_sprite_sheet_156
+  - first:
+      213: -6915931892938537676
+    second: yuz_idle_sprite_sheet_157
+  - first:
+      213: -2112856210150886925
+    second: yuz_idle_sprite_sheet_158
+  - first:
+      213: 1681109822620547731
+    second: yuz_idle_sprite_sheet_159
+  - first:
+      213: -5516170099636112669
+    second: yuz_idle_sprite_sheet_160
+  - first:
+      213: -5346977314422821660
+    second: yuz_idle_sprite_sheet_161
+  - first:
+      213: 965425909166495769
+    second: yuz_idle_sprite_sheet_162
+  - first:
+      213: 6047716237555140345
+    second: yuz_idle_sprite_sheet_163
+  - first:
+      213: 1726662492571096168
+    second: yuz_idle_sprite_sheet_164
+  - first:
+      213: -2781076805483121005
+    second: yuz_idle_sprite_sheet_165
+  - first:
+      213: -3745331129563697151
+    second: yuz_idle_sprite_sheet_166
+  - first:
+      213: -1971060152574459773
+    second: yuz_idle_sprite_sheet_167
+  - first:
+      213: 2116628172350187883
+    second: yuz_idle_sprite_sheet_168
+  - first:
+      213: 5317458015657426143
+    second: yuz_idle_sprite_sheet_169
+  - first:
+      213: -5546533264008339035
+    second: yuz_idle_sprite_sheet_170
+  - first:
+      213: 7402538994821769444
+    second: yuz_idle_sprite_sheet_171
+  - first:
+      213: 2887476602325448308
+    second: yuz_idle_sprite_sheet_172
+  - first:
+      213: -1218068988116360192
+    second: yuz_idle_sprite_sheet_173
+  - first:
+      213: -2777824670355836680
+    second: yuz_idle_sprite_sheet_174
+  - first:
+      213: 8637137504502125200
+    second: yuz_idle_sprite_sheet_175
+  - first:
+      213: 642499614421915368
+    second: yuz_idle_sprite_sheet_176
+  - first:
+      213: 3100139804695339903
+    second: yuz_idle_sprite_sheet_177
+  - first:
+      213: -6743898063744415784
+    second: yuz_idle_sprite_sheet_178
+  - first:
+      213: 6216874321975554063
+    second: yuz_idle_sprite_sheet_179
+  - first:
+      213: -5632417424030538154
+    second: yuz_idle_sprite_sheet_180
+  - first:
+      213: -374130821736180324
+    second: yuz_idle_sprite_sheet_181
+  - first:
+      213: -1900108233405803440
+    second: yuz_idle_sprite_sheet_182
+  - first:
+      213: -1062634234640770326
+    second: yuz_idle_sprite_sheet_183
+  - first:
+      213: 7616431747519336191
+    second: yuz_idle_sprite_sheet_184
+  - first:
+      213: 7491589664326278037
+    second: yuz_idle_sprite_sheet_185
+  - first:
+      213: 5880789167658216019
+    second: yuz_idle_sprite_sheet_186
+  - first:
+      213: 3156245246943477769
+    second: yuz_idle_sprite_sheet_187
+  - first:
+      213: -4956685681758075397
+    second: yuz_idle_sprite_sheet_188
+  - first:
+      213: 5696725780151560310
+    second: yuz_idle_sprite_sheet_189
+  - first:
+      213: 3387590241824115577
+    second: yuz_idle_sprite_sheet_190
+  - first:
+      213: -4705913787650508016
+    second: yuz_idle_sprite_sheet_191
+  - first:
+      213: -9145905414072444306
+    second: yuz_idle_sprite_sheet_192
+  - first:
+      213: -7470463432885788501
+    second: yuz_idle_sprite_sheet_193
+  - first:
+      213: 6789645767750891452
+    second: yuz_idle_sprite_sheet_194
+  - first:
+      213: -6284146036872563156
+    second: yuz_idle_sprite_sheet_195
+  - first:
+      213: 560712668334560547
+    second: yuz_idle_sprite_sheet_196
+  - first:
+      213: -8201580681036300353
+    second: yuz_idle_sprite_sheet_197
+  - first:
+      213: 2688212717483477788
+    second: yuz_idle_sprite_sheet_198
+  - first:
+      213: 6720212787436987911
+    second: yuz_idle_sprite_sheet_199
+  - first:
+      213: -2120590661656476804
+    second: yuz_idle_sprite_sheet_200
+  - first:
+      213: 2348858911604898702
+    second: yuz_idle_sprite_sheet_201
+  - first:
+      213: 2456083053927070638
+    second: yuz_idle_sprite_sheet_202
+  - first:
+      213: -4909180537527323619
+    second: yuz_idle_sprite_sheet_203
+  - first:
+      213: 8962028843043437481
+    second: yuz_idle_sprite_sheet_204
+  - first:
+      213: -6006273349618969327
+    second: yuz_idle_sprite_sheet_205
+  - first:
+      213: -8622599780397350750
+    second: yuz_idle_sprite_sheet_206
+  - first:
+      213: -7452810200943528873
+    second: yuz_idle_sprite_sheet_207
+  - first:
+      213: 1166046173407718679
+    second: yuz_idle_sprite_sheet_208
+  - first:
+      213: 7721839370959016096
+    second: yuz_idle_sprite_sheet_209
+  - first:
+      213: -3613181995887712349
+    second: yuz_idle_sprite_sheet_210
+  - first:
+      213: 3702769552528967568
+    second: yuz_idle_sprite_sheet_211
+  - first:
+      213: 233552471156071581
+    second: yuz_idle_sprite_sheet_212
+  - first:
+      213: -7675627981710213516
+    second: yuz_idle_sprite_sheet_213
+  - first:
+      213: 8413462976598783083
+    second: yuz_idle_sprite_sheet_214
+  - first:
+      213: 188760333953088891
+    second: yuz_idle_sprite_sheet_215
+  - first:
+      213: 8774849086613664354
+    second: yuz_idle_sprite_sheet_216
+  - first:
+      213: -2830879771227675249
+    second: yuz_idle_sprite_sheet_217
+  - first:
+      213: -5115300225439224796
+    second: yuz_idle_sprite_sheet_218
+  - first:
+      213: -821615333438217162
+    second: yuz_idle_sprite_sheet_219
+  - first:
+      213: -5740062568671750619
+    second: yuz_idle_sprite_sheet_220
+  - first:
+      213: -7600411452508314271
+    second: yuz_idle_sprite_sheet_221
+  - first:
+      213: -5353837017930201434
+    second: yuz_idle_sprite_sheet_222
+  - first:
+      213: 7055579772875389186
+    second: yuz_idle_sprite_sheet_223
+  - first:
+      213: 5359048611229556228
+    second: yuz_idle_sprite_sheet_224
+  - first:
+      213: -7787737826179093732
+    second: yuz_idle_sprite_sheet_225
+  - first:
+      213: -5177213247927037518
+    second: yuz_idle_sprite_sheet_226
+  - first:
+      213: 1150000045087969169
+    second: yuz_idle_sprite_sheet_227
+  - first:
+      213: -8338446463837997450
+    second: yuz_idle_sprite_sheet_228
+  - first:
+      213: -5481886975699752946
+    second: yuz_idle_sprite_sheet_229
+  - first:
+      213: -3427915513654346751
+    second: yuz_idle_sprite_sheet_230
+  - first:
+      213: 8129823997211654762
+    second: yuz_idle_sprite_sheet_231
+  - first:
+      213: 1185050110900927982
+    second: yuz_idle_sprite_sheet_232
+  - first:
+      213: 1406472340682014840
+    second: yuz_idle_sprite_sheet_233
+  - first:
+      213: 4281159723036557263
+    second: yuz_idle_sprite_sheet_234
+  - first:
+      213: -2448153884935384400
+    second: yuz_idle_sprite_sheet_235
+  - first:
+      213: 5442039150903151710
+    second: yuz_idle_sprite_sheet_236
+  - first:
+      213: -3237149661062304090
+    second: yuz_idle_sprite_sheet_237
+  - first:
+      213: -4222550062234826143
+    second: yuz_idle_sprite_sheet_238
+  - first:
+      213: -8118006498555653797
+    second: yuz_idle_sprite_sheet_239
+  - first:
+      213: -8668348182900539065
+    second: yuz_idle_sprite_sheet_240
+  - first:
+      213: 1797496101280146807
+    second: yuz_idle_sprite_sheet_241
+  - first:
+      213: 1680829488647876429
+    second: yuz_idle_sprite_sheet_242
+  - first:
+      213: 6247547461372070024
+    second: yuz_idle_sprite_sheet_243
+  - first:
+      213: 8705782990389092757
+    second: yuz_idle_sprite_sheet_244
+  - first:
+      213: 5683943955775546275
+    second: yuz_idle_sprite_sheet_245
+  - first:
+      213: -7614351274296350258
+    second: yuz_idle_sprite_sheet_246
+  - first:
+      213: -1992594993711605127
+    second: yuz_idle_sprite_sheet_247
+  - first:
+      213: 1232173786574579946
+    second: yuz_idle_sprite_sheet_248
+  - first:
+      213: -7260483337631724577
+    second: yuz_idle_sprite_sheet_249
+  - first:
+      213: 8465745206317463310
+    second: yuz_idle_sprite_sheet_250
+  - first:
+      213: 2792963254168807585
+    second: yuz_idle_sprite_sheet_251
+  - first:
+      213: 7366090313855828285
+    second: yuz_idle_sprite_sheet_252
+  - first:
+      213: -4355118868780182590
+    second: yuz_idle_sprite_sheet_253
+  - first:
+      213: -2211935746555614775
+    second: yuz_idle_sprite_sheet_254
+  - first:
+      213: -3856979120231229210
+    second: yuz_idle_sprite_sheet_255
+  - first:
+      213: 4361512994124137925
+    second: yuz_idle_sprite_sheet_256
+  - first:
+      213: -4485899413901983693
+    second: yuz_idle_sprite_sheet_257
+  - first:
+      213: -7329822162699220874
+    second: yuz_idle_sprite_sheet_258
+  - first:
+      213: -5311450043890923558
+    second: yuz_idle_sprite_sheet_259
+  - first:
+      213: -4011334217492227684
+    second: yuz_idle_sprite_sheet_260
+  - first:
+      213: 5952928229093921577
+    second: yuz_idle_sprite_sheet_261
+  - first:
+      213: 3131506885930965139
+    second: yuz_idle_sprite_sheet_262
+  - first:
+      213: 7140218423875693763
+    second: yuz_idle_sprite_sheet_263
+  - first:
+      213: -8691737414764264614
+    second: yuz_idle_sprite_sheet_264
+  - first:
+      213: -8580201751160836019
+    second: yuz_idle_sprite_sheet_265
+  - first:
+      213: -4972557293631158217
+    second: yuz_idle_sprite_sheet_266
+  - first:
+      213: 8097955928623000985
+    second: yuz_idle_sprite_sheet_267
+  - first:
+      213: -1155463374971990921
+    second: yuz_idle_sprite_sheet_268
+  - first:
+      213: -6524447317156242231
+    second: yuz_idle_sprite_sheet_269
+  - first:
+      213: 80664651671223708
+    second: yuz_idle_sprite_sheet_270
+  - first:
+      213: -6897306818412111619
+    second: yuz_idle_sprite_sheet_271
+  - first:
+      213: -8786846324500581933
+    second: yuz_idle_sprite_sheet_272
+  - first:
+      213: -2546688420520414091
+    second: yuz_idle_sprite_sheet_273
+  - first:
+      213: -6175830230397882564
+    second: yuz_idle_sprite_sheet_274
+  - first:
+      213: -2386168446758859273
+    second: yuz_idle_sprite_sheet_275
+  - first:
+      213: 6490811218633716294
+    second: yuz_idle_sprite_sheet_276
+  - first:
+      213: -4602246609085583996
+    second: yuz_idle_sprite_sheet_277
+  - first:
+      213: 2425477592787602570
+    second: yuz_idle_sprite_sheet_278
+  - first:
+      213: -1550366166657563613
+    second: yuz_idle_sprite_sheet_279
+  - first:
+      213: 1597570180103187342
+    second: yuz_idle_sprite_sheet_280
+  - first:
+      213: -8191247681151609498
+    second: yuz_idle_sprite_sheet_281
+  - first:
+      213: 2930335972312008239
+    second: yuz_idle_sprite_sheet_282
+  - first:
+      213: 3507476371784491603
+    second: yuz_idle_sprite_sheet_283
+  - first:
+      213: 6278818746689655098
+    second: yuz_idle_sprite_sheet_284
+  - first:
+      213: -2628435276753144745
+    second: yuz_idle_sprite_sheet_285
+  - first:
+      213: -6965286868161496156
+    second: yuz_idle_sprite_sheet_286
+  - first:
+      213: 9184790023117032860
+    second: yuz_idle_sprite_sheet_287
+  - first:
+      213: -7155247599173753471
+    second: yuz_idle_sprite_sheet_288
+  - first:
+      213: 912852424272320299
+    second: yuz_idle_sprite_sheet_289
+  - first:
+      213: 6034544702198539444
+    second: yuz_idle_sprite_sheet_290
+  - first:
+      213: -6367607621626277264
+    second: yuz_idle_sprite_sheet_291
+  - first:
+      213: 2767733338909347049
+    second: yuz_idle_sprite_sheet_292
+  - first:
+      213: -7317739217023316239
+    second: yuz_idle_sprite_sheet_293
+  - first:
+      213: -5582988900446103609
+    second: yuz_idle_sprite_sheet_294
+  - first:
+      213: -9190297014214760885
+    second: yuz_idle_sprite_sheet_295
+  - first:
+      213: -7047341407723104416
+    second: yuz_idle_sprite_sheet_296
+  - first:
+      213: 6581209180249172339
+    second: yuz_idle_sprite_sheet_297
+  - first:
+      213: 1763671210943448196
+    second: yuz_idle_sprite_sheet_298
+  - first:
+      213: -6261327339076718345
+    second: yuz_idle_sprite_sheet_299
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 51
+        width: 149
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbc0c22f61cd9ff0800000000000000
+      internalID: -27653339625763873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 51
+        width: 149
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18434e04d176a7fe0800000000000000
+      internalID: -1190525776145664895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 51
+        width: 149
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7bce0244ebb6d40800000000000000
+      internalID: 5578761763247929325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 51
+        width: 148
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a33aa67d8dfd2e50800000000000000
+      internalID: 6786358997540287393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 51
+        width: 149
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e761e28845e2c80800000000000000
+      internalID: -8345640115605438912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 51
+        width: 149
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a36fb2b1f810240800000000000000
+      internalID: 4756240028344400503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 51
+        width: 149
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764a937937597e550800000000000000
+      internalID: 6190080536534951015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 51
+        width: 150
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31aa132d21614f930800000000000000
+      internalID: 4175987024570984979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 51
+        width: 149
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52680552a1280570800000000000000
+      internalID: 8433027283346285147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 51
+        width: 149
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151d32e87f7d9a8c0800000000000000
+      internalID: -3987418536818257583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 51
+        width: 152
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408141012b5d5b920800000000000000
+      internalID: 3005543287090321412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 2274
+        y: 51
+        width: 149
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5970cf90a37dced00800000000000000
+      internalID: 1003413461272364949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 2477
+        y: 51
+        width: 150
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97bbc762340e62e90800000000000000
+      internalID: -7050701587588793479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 2681
+        y: 51
+        width: 149
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c16453ad10e5ac50800000000000000
+      internalID: 6675988440545518016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 51
+        width: 149
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88027a7451ebb4d0800000000000000
+      internalID: -3117650564076140401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 3087
+        y: 51
+        width: 149
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72593d00bd062d690800000000000000
+      internalID: -7578888729183152857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 3290
+        y: 51
+        width: 149
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7aa4d41ff4771e0800000000000000
+      internalID: -2200201995144747021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 3494
+        y: 51
+        width: 149
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3abfc0d39577ca0800000000000000
+      internalID: -6019244258211683390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 3703
+        y: 51
+        width: 148
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02751b2a46b3c17b0800000000000000
+      internalID: -5252257762008541408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 3906
+        y: 51
+        width: 149
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1372398bf296f3c0800000000000000
+      internalID: -4326108783006551268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 4109
+        y: 51
+        width: 149
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463d0c0fb6bb8ac40800000000000000
+      internalID: 5523871015244976996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 4312
+        y: 51
+        width: 149
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01931ed022e4d230800000000000000
+      internalID: 3662801027751710990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 4515
+        y: 51
+        width: 150
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb7e7add7e5bab80800000000000000
+      internalID: -8382502386790401052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 4719
+        y: 51
+        width: 149
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2105bd6829b0ee00800000000000000
+      internalID: 1072060294604587309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 4922
+        y: 51
+        width: 149
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bca77b0d14cfe70800000000000000
+      internalID: 9150260907597286231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 5127
+        y: 51
+        width: 152
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218e49f8a7801aaa0800000000000000
+      internalID: -6151626293523453934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 5334
+        y: 51
+        width: 149
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11b32d703484bd00800000000000000
+      internalID: 987559562093768990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 5537
+        y: 51
+        width: 150
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96803f139e38b770800000000000000
+      internalID: 8626713887832573598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 5741
+        y: 51
+        width: 149
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052b26b8ea3fbead0800000000000000
+      internalID: -2671774022925897136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 5944
+        y: 51
+        width: 149
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3b41fca09bff9d0800000000000000
+      internalID: -2738266592342920216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 6147
+        y: 51
+        width: 149
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611428aabdd2ed040800000000000000
+      internalID: 4674223884738904342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 6350
+        y: 51
+        width: 149
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e494d1b3229af200800000000000000
+      internalID: 214644614258529506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 6554
+        y: 51
+        width: 149
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba93163528c6bd690800000000000000
+      internalID: -7576342641120298581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 6763
+        y: 51
+        width: 143
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68551cc986fd044f0800000000000000
+      internalID: -846431089546144378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 6966
+        y: 51
+        width: 149
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abeb3d67084ab7fe0800000000000000
+      internalID: -1190176804853006662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 7169
+        y: 51
+        width: 149
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25cabf211b342cd40800000000000000
+      internalID: 5603115314209074258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 7372
+        y: 51
+        width: 149
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b4bde19af773750800000000000000
+      internalID: 6284632169362705302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 7575
+        y: 51
+        width: 150
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d427ecd0efc00c2e0800000000000000
+      internalID: -2107670340316532147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 7779
+        y: 51
+        width: 149
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718ee97c150eb9df0800000000000000
+      internalID: -172297518877579241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 7983
+        y: 51
+        width: 148
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a57825dc0ff61c0800000000000000
+      internalID: -4508119937331012985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 8191
+        y: 51
+        width: 143
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5bb2221dc3b9c80800000000000000
+      internalID: -8314985418090367504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 8394
+        y: 51
+        width: 148
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96336c40eda494db0800000000000000
+      internalID: -4807228809818000535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 8597
+        y: 51
+        width: 149
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9971ed2b5ed3d8410800000000000000
+      internalID: 1480907909232465817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 8801
+        y: 51
+        width: 149
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84e9c73ac4e9e4b0800000000000000
+      internalID: -5410541920138435445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 9004
+        y: 51
+        width: 149
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09562abb1687eaf30800000000000000
+      internalID: 4588737431492257168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_45
+      rect:
+        serializedVersion: 2
+        x: 9207
+        y: 51
+        width: 149
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f88b78a21a2a9b0800000000000000
+      internalID: -5070313026428039348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_46
+      rect:
+        serializedVersion: 2
+        x: 9411
+        y: 51
+        width: 148
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717a4c1c35e664450800000000000000
+      internalID: 6072662453567923991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_47
+      rect:
+        serializedVersion: 2
+        x: 9619
+        y: 51
+        width: 144
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860ed0bef9c53eb80800000000000000
+      internalID: -8366741840811138968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_48
+      rect:
+        serializedVersion: 2
+        x: 9823
+        y: 51
+        width: 143
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3156cbba76064c790800000000000000
+      internalID: -7510772280167996141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_49
+      rect:
+        serializedVersion: 2
+        x: 10026
+        y: 51
+        width: 149
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa51c655488cf5a0800000000000000
+      internalID: -6486159531930723599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_50
+      rect:
+        serializedVersion: 2
+        x: 10229
+        y: 51
+        width: 149
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2504f2f018d16ba10800000000000000
+      internalID: 1924758330890207314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_51
+      rect:
+        serializedVersion: 2
+        x: 10432
+        y: 51
+        width: 149
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8a4959e2455f940800000000000000
+      internalID: 5329258293117626530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_52
+      rect:
+        serializedVersion: 2
+        x: 10635
+        y: 51
+        width: 150
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16f9695018c9be20800000000000000
+      internalID: 3366942168981304860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_53
+      rect:
+        serializedVersion: 2
+        x: 10839
+        y: 51
+        width: 149
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fdfcd83625d0e580800000000000000
+      internalID: -8799799311742468616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_54
+      rect:
+        serializedVersion: 2
+        x: 11042
+        y: 51
+        width: 149
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b556858b3721bca30800000000000000
+      internalID: 4236500162695423323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_55
+      rect:
+        serializedVersion: 2
+        x: 11246
+        y: 51
+        width: 148
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983fcf198befe7f00800000000000000
+      internalID: 1116609826311173001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_56
+      rect:
+        serializedVersion: 2
+        x: 11454
+        y: 51
+        width: 148
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaeb8f30633f4bd00800000000000000
+      internalID: 987681631621398186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_57
+      rect:
+        serializedVersion: 2
+        x: 11657
+        y: 51
+        width: 149
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf019c1886677e460800000000000000
+      internalID: 7270910314639069436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_58
+      rect:
+        serializedVersion: 2
+        x: 11861
+        y: 51
+        width: 149
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a25ee2e3d7c535f0800000000000000
+      internalID: -777495647792246111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yuz_idle_sprite_sheet_59
+      rect:
+        serializedVersion: 2
+        x: 12064
+        y: 51
+        width: 149
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484ad528c68e255c0800000000000000
+      internalID: -4228061547406187388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ea68128de6ae53f409c7e826e6411362
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      yuz_idle_sprite_sheet_0: -27653339625763873
+      yuz_idle_sprite_sheet_1: -1190525776145664895
+      yuz_idle_sprite_sheet_10: 3005543287090321412
+      yuz_idle_sprite_sheet_11: 1003413461272364949
+      yuz_idle_sprite_sheet_12: -7050701587588793479
+      yuz_idle_sprite_sheet_13: 6675988440545518016
+      yuz_idle_sprite_sheet_14: -3117650564076140401
+      yuz_idle_sprite_sheet_15: -7578888729183152857
+      yuz_idle_sprite_sheet_16: -2200201995144747021
+      yuz_idle_sprite_sheet_17: -6019244258211683390
+      yuz_idle_sprite_sheet_18: -5252257762008541408
+      yuz_idle_sprite_sheet_19: -4326108783006551268
+      yuz_idle_sprite_sheet_2: 5578761763247929325
+      yuz_idle_sprite_sheet_20: 5523871015244976996
+      yuz_idle_sprite_sheet_21: 3662801027751710990
+      yuz_idle_sprite_sheet_22: -8382502386790401052
+      yuz_idle_sprite_sheet_23: 1072060294604587309
+      yuz_idle_sprite_sheet_24: 9150260907597286231
+      yuz_idle_sprite_sheet_25: -6151626293523453934
+      yuz_idle_sprite_sheet_26: 987559562093768990
+      yuz_idle_sprite_sheet_27: 8626713887832573598
+      yuz_idle_sprite_sheet_28: -2671774022925897136
+      yuz_idle_sprite_sheet_29: -2738266592342920216
+      yuz_idle_sprite_sheet_3: 6786358997540287393
+      yuz_idle_sprite_sheet_30: 4674223884738904342
+      yuz_idle_sprite_sheet_31: 214644614258529506
+      yuz_idle_sprite_sheet_32: -7576342641120298581
+      yuz_idle_sprite_sheet_33: -846431089546144378
+      yuz_idle_sprite_sheet_34: -1190176804853006662
+      yuz_idle_sprite_sheet_35: 5603115314209074258
+      yuz_idle_sprite_sheet_36: 6284632169362705302
+      yuz_idle_sprite_sheet_37: -2107670340316532147
+      yuz_idle_sprite_sheet_38: -172297518877579241
+      yuz_idle_sprite_sheet_39: -4508119937331012985
+      yuz_idle_sprite_sheet_4: -8345640115605438912
+      yuz_idle_sprite_sheet_40: -8314985418090367504
+      yuz_idle_sprite_sheet_41: -4807228809818000535
+      yuz_idle_sprite_sheet_42: 1480907909232465817
+      yuz_idle_sprite_sheet_43: -5410541920138435445
+      yuz_idle_sprite_sheet_44: 4588737431492257168
+      yuz_idle_sprite_sheet_45: -5070313026428039348
+      yuz_idle_sprite_sheet_46: 6072662453567923991
+      yuz_idle_sprite_sheet_47: -8366741840811138968
+      yuz_idle_sprite_sheet_48: -7510772280167996141
+      yuz_idle_sprite_sheet_49: -6486159531930723599
+      yuz_idle_sprite_sheet_5: 4756240028344400503
+      yuz_idle_sprite_sheet_50: 1924758330890207314
+      yuz_idle_sprite_sheet_51: 5329258293117626530
+      yuz_idle_sprite_sheet_52: 3366942168981304860
+      yuz_idle_sprite_sheet_53: -8799799311742468616
+      yuz_idle_sprite_sheet_54: 4236500162695423323
+      yuz_idle_sprite_sheet_55: 1116609826311173001
+      yuz_idle_sprite_sheet_56: 987681631621398186
+      yuz_idle_sprite_sheet_57: 7270910314639069436
+      yuz_idle_sprite_sheet_58: -777495647792246111
+      yuz_idle_sprite_sheet_59: -4228061547406187388
+      yuz_idle_sprite_sheet_6: 6190080536534951015
+      yuz_idle_sprite_sheet_7: 4175987024570984979
+      yuz_idle_sprite_sheet_8: 8433027283346285147
+      yuz_idle_sprite_sheet_9: -3987418536818257583
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
